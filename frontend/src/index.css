@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Arabic:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .glass {
+    @apply bg-white/30 backdrop-blur-lg border border-white/20 shadow-lg;
+  }
+  .glass-dark {
+    @apply bg-black/30 backdrop-blur-lg border border-white/10 shadow-lg text-white;
+  }
+}
+
+body {
+  direction: rtl;
+  background: linear-gradient(90deg, #E63E32 0%, #F18A21 50%, #F8C033 100%);
+  min-height: 100vh;
+}
